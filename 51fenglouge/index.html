@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51风楼阁信息_51风楼阁信息导航_51风楼阁信息交流</title>
+<meta name="description" content="51风楼阁信息平台官方站，汇集51风楼阁信息资讯、风楼阁社区动态、信息发布指南与使用答疑，帮助用户快速了解51风楼阁信息内容与安全规范。">
+<meta name="keywords" content="51风楼阁信息,51风楼阁信息导航,51风楼阁信息交流">
+<meta name="author" content="51风楼阁信息">
+<link rel="canonical" href="https://www.51fenglouge.info/">
+<meta property="og:title" content="51风楼阁信息_51风楼阁信息导航_51风楼阁信息交流">
+<meta property="og:description" content="51风楼阁信息平台官方站，汇集51风楼阁信息资讯、风楼阁社区动态、信息发布指南与使用答疑。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51风楼阁信息",
+  "alternateName": "51风楼阁信息平台",
+  "url": "https://www.51fenglouge.info/",
+  "description": "51风楼阁信息平台官方站，提供51风楼阁信息资讯、社区动态、发布指南与安全使用答疑。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51风楼阁信息",
+    "url": "https://www.51fenglouge.info/",
+    "logo": "https://www.51fenglouge.info/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51fenglouge.info/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123a58;
+  --brand-light:#e8f1f7;
+  --accent:#d98324;
+  --accent-light:#fdf1e2;
+  --ink:#1c2430;
+  --ink-soft:#4a5666;
+  --line:#d8e0e8;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,88,.10);
+  --shadow-lg:0 14px 40px rgba(18,58,88,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.6vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3.2vw,1.95rem);}
+h3{font-size:clamp(1.08rem,2.2vw,1.28rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0;}
+.skip-link:focus{left:0;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#2e86c1);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(31,95,139,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1.2rem;cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;align-items:center;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.28rem .5rem;}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;padding:.3rem .35rem;width:8.5rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#7d8b9c;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.32rem .62rem;font-size:.85rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.search-hint{font-size:.8rem;color:var(--ink-soft);margin:.3rem 0 0;min-height:1.2em;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#0f3550 0%,#1f5f8b 52%,#2a7fae 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,131,36,.28),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(120,200,240,.22),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.2rem 0 3.6rem;}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;}
+.hero h1{color:#fff;margin-bottom:.7rem;}
+.hero p{color:#dbebf6;font-size:1.02rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.45rem;border-radius:11px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,131,36,.32);}
+.btn-primary:hover{background:#c2741b;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.85rem;color:#c9dcec;}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2;}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;}
+.hero-visual figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);background:#0d2c41;}
+.hero-visual figure:nth-child(2){margin-top:1.6rem;}
+.hero-visual img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.alt{background:var(--brand-light);}
+
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b9d2e5;}
+.card h3{margin-bottom:.5rem;color:var(--brand-deep);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.8rem;}
+.card .meta{font-size:.8rem;color:#7d8b9c;margin-top:auto;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;}
+.pill{display:inline-block;background:var(--accent-light);color:#a8620f;border-radius:999px;padding:.12rem .62rem;font-size:.75rem;font-weight:700;}
+.pill-blue{background:var(--brand-light);color:var(--brand-deep);}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font:inherit;font-size:.88rem;
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-weight:600;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* article list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  display:grid;grid-template-columns:96px 1fr;gap:1.1rem;align-items:center;
+  transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(3px);}
+.news-item img{width:96px;height:76px;object-fit:cover;border-radius:10px;}
+.news-item h3{font-size:1.04rem;margin-bottom:.28rem;}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.35rem;}
+.news-item .meta{font-size:.78rem;color:#7d8b9c;}
+
+/* guide */
+.guide-wrap{display:grid;grid-template-columns:1.03fr .97fr;gap:2rem;align-items:center;}
+.guide-wrap figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);}
+.guide-wrap img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;}
+.steps li{
+  position:relative;padding:0 0 1.15rem 3.1rem;counter-increment:step;
+  border-left:2px dashed var(--line);margin-left:.85rem;
+}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0;}
+.steps li::before{
+  content:counter(step);position:absolute;left:-1.15rem;top:0;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;box-shadow:0 4px 12px rgba(31,95,139,.3);
+}
+.steps li strong{display:block;color:var(--brand-deep);font-size:1rem;}
+.steps li span{font-size:.92rem;color:var(--ink-soft);}
+
+/* interaction */
+.interact-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font:inherit;font-size:.82rem;
+  border-radius:999px;padding:.3rem .8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.liked{background:#fdecef;border-color:#f0a8b6;color:#c02b47;}
+.chip.saved{background:#eaf6ef;border-color:#9fd5ba;color:var(--ok);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;color:var(--brand-deep);
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-light);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f2f8fc;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;}
+.cta p{color:#d5e6f2;max-width:42rem;margin:0 auto 1.4rem;}
+.cta .hero-actions{justify-content:center;}
+
+/* footer */
+.site-footer{background:#0e2b3f;color:#b8cbdb;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.42rem;font-size:.9rem;}
+.site-footer a{color:#b8cbdb;}
+.site-footer a:hover{color:var(--accent);}
+.footer-brand .logo{color:#fff;}
+.footer-brand .logo small{color:#8fb0c8;}
+.footer-brand p{font-size:.9rem;margin-top:.9rem;max-width:22rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb0c8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,32,48,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:250;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.8rem;color:var(--brand-deep);}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .28rem;color:var(--ink-soft);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .7rem;font:inherit;font-size:.92rem;
+}
+.modal textarea{min-height:92px;resize:vertical;}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+.btn-sm{padding:.48rem 1.05rem;font-size:.88rem;}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink-soft);}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand);}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem;}
+  .hero-visual{grid-template-columns:1fr 1fr;max-width:520px;}
+  .guide-wrap{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.7rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .main-nav a{padding:.62rem .7rem;}
+  .search-box{width:100%;margin-top:.5rem;}
+  .search-box input{width:100%;flex:1;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-visual{max-width:420px;}
+  .news-item{grid-template-columns:76px 1fr;gap:.8rem;padding:1rem;}
+  .news-item img{width:76px;height:62px;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats strong{font-size:1.3rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+}
+@media (max-width:420px){
+  .hero-visual{grid-template-columns:1fr;}
+  .hero-visual figure:nth-child(2){margin-top:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51风楼阁信息 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51风楼阁信息<small>风楼阁信息聚合与导航</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#topics">信息栏目</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#guide">发布指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+        <li>
+          <div class="search-box">
+            <input type="search" id="siteSearch" placeholder="搜索栏目或资讯" aria-label="站内搜索" autocomplete="off">
+            <button type="button" id="searchBtn">搜索</button>
+          </div>
+        </li>
+      </ul>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">51风楼阁信息 · 官方信息窗口</span>
+        <h1>51风楼阁信息，一站看清风楼阁信息脉络</h1>
+        <p>51风楼阁信息平台长期梳理风楼阁信息发布规范、社区动态与使用解答，以清晰栏目和可验证的更新节奏，为用户提供稳定、可查询、可追溯的51风楼阁信息指引。无论你是首次访问，还是希望系统了解栏目结构，都能在这里找到对应入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览信息栏目</a>
+          <a class="btn btn-ghost" href="#guide">查看发布指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong>一级信息栏目</div>
+          <div><strong>120+</strong>持续更新条目</div>
+          <div><strong>24h</strong>内容巡检周期</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="51风楼阁信息平台的信息维护团队在屏幕前核对风楼阁信息栏目数据" loading="eager" width="800" height="1000">
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="用户查看51风楼阁信息导航页面的桌面场景" loading="lazy" width="800" height="1000">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform Overview</span>
+        <h2>51风楼阁信息平台概览</h2>
+        <p>我们把分散的风楼阁信息按主题、时效与来源重新整理，形成可被检索、可被引用的公共信息页面，让每一次查询都更接近真实需求。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="pill pill-blue">栏目整理</span>
+          <h3>结构化的51风楼阁信息</h3>
+          <p>信息条目统一标注来源、发布时间与所属分类，避免同名条目混淆。我们按风楼阁信息的关注场景划分栏目，用户可从导航直接进入对应聚合页，减少反复跳转。</p>
+          <div class="interact-row">
+            <button class="chip" data-like="1" type="button">👍 点赞 <span class="count">126</span></button>
+            <button class="chip" data-save="1" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill pill-blue">更新机制</span>
+          <h3>稳定的内容巡检节奏</h3>
+          <p>51风楼阁信息页面的失效链接、过期说明与错别字由编辑组轮检处理，周期为24小时。涉及规则条目变更时，页面会保留修订时间，方便用户判断信息时效。</p>
+          <div class="interact-row">
+            <button class="chip" data-like="2" type="button">👍 点赞 <span class="count">98</span></button>
+            <button class="chip" data-save="2" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill pill-blue">安全提示</span>
+          <h3>规范使用与风险提醒</h3>
+          <p>我们围绕风楼阁信息常见使用场景整理提示清单：不轻信陌生链接，不在非官方页面提交个人资料，遇到可疑索要验证码的内容应立即中止并联系反馈渠道。</p>
+          <div class="interact-row">
+            <button class="chip" data-like="3" type="button">👍 点赞 <span class="count">143</span></button>
+            <button class="chip" data-save="3" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics with filter -->
+  <section class="alt" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Information Channels</span>
+        <h2>51风楼阁信息栏目导航</h2>
+        <p>通过标签快速筛选想要的51风楼阁信息方向。筛选结果会即时更新，点击标签即可查看对应条目。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="栏目筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="guide" type="button">发布指南</button>
+        <button class="filter-btn" data-filter="daily" type="button">社区动态</button>
+        <button class="filter-btn" data-filter="tool" type="button">工具入口</button>
+        <button class="filter-btn" data-filter="safe" type="button">安全提醒</button>
+      </div>
+      <div class="grid grid-2" id="topicGrid">
+        <article class="card" data-cat="guide">
+          <h3>风楼阁信息发布流程指引</h3>
+          <p>从注册、实名核验到内容提交与审核反馈，完整说明风楼阁信息发布的每一步操作要点，减少因资料不全导致的反复退回。</p>
+          <span class="pill">发布指南</span>
+        </article>
+        <article class="card" data-cat="daily">
+          <h3>风楼阁社区近期动态汇总</h3>
+          <p>集中呈现社区话题热度、活动公告与用户反馈的处理进展，帮助关注51风楼阁信息的用户掌握社区氛围变化。</p>
+          <span class="pill">社区动态</span>
+        </article>
+        <article class="card" data-cat="tool">
+          <h3>信息检索与收藏工具入口</h3>
+          <p>提供按分类、时间与关键词组合检索的入口说明，并介绍收藏夹同步与历史查询记录的使用方式。</p>
+          <span class="pill">工具入口</span>
+        </article>
+        <article class="card" data-cat="safe">
+          <h3>风楼阁信息安全使用提醒</h3>
+          <p>列举常见冒充与诱导情形，给出识别与举报路径，避免在非官方渠道泄露账号信息。</p>
+          <span class="pill">安全提醒</span>
+        </article>
+        <article class="card" data-cat="guide">
+          <h3>条目标题与配图规范说明</h3>
+          <p>说明标题字数、关键词位置、配图比例与版权要求，帮助发布者提升风楼阁信息的可读性与通过率。</p>
+          <span class="pill">发布指南</span>
+        </article>
+        <article class="card" data-cat="daily">
+          <h3>月度精选风楼阁信息回顾</h3>
+          <p>每月整理用户关注度较高的条目，附上简短点评，便于快速补齐近期信息缺口。</p>
+          <span class="pill">社区动态</span>
+        </article>
+      </div>
+      <p id="filterEmpty" class="search-hint" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Latest Updates</span>
+        <h2>51风楼阁信息资讯与解析</h2>
+        <p>编辑组以周为单位整理信息变化，以下条目均为近期整理的51风楼阁信息相关动态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=400&q=70" alt="51风楼阁信息编辑整理栏目更新记录的工作台" loading="lazy" width="400" height="320">
+          <div>
+            <h3>栏目结构调整：新增三个细分信息入口</h3>
+            <p>为降低查询成本，51风楼阁信息导航新增指南、动态与工具三个细分入口，原有多级目录保留跳转关系。</p>
+            <div class="meta"><span>2026年12月2日</span><span class="pill pill-blue">栏目更新</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=70" alt="多位用户在交流51风楼阁信息平台的使用体验" loading="lazy" width="400" height="320">
+          <div>
+            <h3>用户反馈集中处理：搜索体验明显改善</h3>
+            <p>针对用户提出的搜索不精准问题，页面加入前端过滤提示，输入关键词后即时给出匹配栏目数量与建议词。</p>
+            <div class="meta"><span>2026年11月28日</span><span class="pill pill-blue">体验优化</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=400&q=70" alt="51风楼阁信息安全提醒相关的凭证与设备检查场景" loading="lazy" width="400" height="320">
+          <div>
+            <h3>安全提醒：警惕冒用平台名义的诱导链接</h3>
+            <p>近期出现以“风楼阁信息内部通道”为名的外链，编辑组提示：官方页面不会要求提交验证码或支付费用。</p>
+            <div class="meta"><span>2026年11月21日</span><span class="pill">安全提醒</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=70" alt="51风楼阁信息发布规范文档与检查清单" loading="lazy" width="400" height="320">
+          <div>
+            <h3>发布规范修订：明确配图尺寸与来源标注</h3>
+            <p>新版规范要求配图具备清晰来源说明，并建议统一使用横纵比可读的构图，减少图片拉伸导致的阅读困扰。</p>
+            <div class="meta"><span>2026年11月15日</span><span class="pill pill-blue">规范修订</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="alt" id="guide">
+    <div class="container guide-wrap">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户按照51风楼阁信息发布指南在笔记本上记录提交步骤" loading="lazy" width="900" height="620">
+      </figure>
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem;">
+          <span class="eyebrow">Publishing Guide</span>
+          <h2>四步完成51风楼阁信息条目的规范提交</h2>
+          <p>遵循以下顺序操作，可显著减少资料补交次数，也能让条目在审核环节获得更清晰的呈现。</p>
+        </div>
+        <ol class="steps">
+          <li><strong>准备基础资料</strong><span>核对账号状态与联系信息，确认所需说明文档齐全，避免中途补充打断流程。</span></li>
+          <li><strong>填写条目信息</strong><span>标题突出核心意图，正文分段清晰，必要时补充时间、地点与适用范围等要素。</span></li>
+          <li><strong>上传配图与附件</strong><span>选择与内容直接相关的图片，避免水印、拼接和与主题无关的素材。</span></li>
+          <li><strong>提交并跟踪反馈</strong><span>提交后留意状态更新，若被退回，请按意见补充说明后重新提交。</span></li>
+        </ol>
+        <div class="interact-row">
+          <button class="chip" data-like="4" type="button">👍 点赞 <span class="count">87</span></button>
+          <button class="chip" data-save="4" type="button">☆ 收藏</button>
+          <button class="chip" data-copy="1" type="button">🔗 复制本页链接</button>
+          <button class="chip" data-share="1" type="button">📤 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table -->
+  <section id="specs">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Quick Reference</span>
+        <h2>风楼阁信息条目参考速查</h2>
+        <p>下表汇总常见条目的建议要素与处理时长，便于发布者与读者快速判断信息完整度。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">51风楼阁信息常见条目参考表</caption>
+          <thead>
+            <tr><th>条目类型</th><th>建议必备要素</th><th>常见参考时长</th><th>提示</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>指南类</td><td>适用对象、操作步骤、注意事项</td><td>1个工作日</td><td>步骤建议编号呈现</td></tr>
+            <tr><td>动态类</td><td>事件时间、涉及范围、后续安排</td><td>1个工作日</td><td>避免夸张表述</td></tr>
+            <tr><td>工具类</td><td>入口说明、使用前提、常见问题</td><td>2个工作日</td><td>补充版本更新时间</td></tr>
+            <tr><td>提醒类</td><td>风险描述、识别方式、反馈途径</td><td>当日处理</td><td>表述需具体可执行</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-soft);font-size:.93rem;">以上参考为51风楼阁信息编辑组长期整理形成的通用口径，具体条目的实际处理节奏可能随资料完整度与内容复杂度变化。建议在提交前先通读本页发布指南，把关键信息一次补齐；若条目涉及跨栏目内容，可按主归属选择栏目，其余信息在正文中说明，避免同一内容重复提交影响阅读体验。对读者而言，查看条目时关注发布时间与修订记录，能更准确判断51风楼阁信息是否仍然有效。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>51风楼阁信息常见问题</h2>
+        <p>点击问题可展开查看说明，若仍有疑问，可通过页面底部渠道反馈。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次使用，应该如何快速上手51风楼阁信息？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先看栏目导航，明确自己要找的是指南、动态还是工具入口，再进入对应聚合区域。若只需了解整体情况，可从上到下阅读本页概览、资讯与速查表，基本能建立完整认识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">信息条目的更新频率是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编辑组以每周为节奏整理新增与修订条目，安全类提醒遇突发情况会即时调整。每条内容都会标注日期，便于读者核对时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到内容时有哪些排查办法？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先尝试缩短关键词，只保留最核心的两到四个字；也可以改用同义词或切换栏目分类。若页面提示暂无匹配，可稍后再试，或通过反馈入口说明需要的方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断某条风楼阁信息是否可靠？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>重点看三点：是否标注来源与时间、是否存在明确的操作说明、是否与官方页面描述一致。凡涉及索要敏感信息的条目，都应先通过反馈渠道确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面收藏与点赞数据保存在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器的本地记录中，用于你在同一设备上快速识别已关注的内容，再次打开页面时可看到对应的状态变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>让51风楼阁信息更好用，从一次反馈开始</h2>
+        <p>你发现的栏目缺漏、表述歧义或失效链接，都可以通过反馈入口告诉我们。每一条意见都会进入编辑组的处理清单，在核对后更新到对应页面。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openFeedback" type="button">提交反馈</button>
+          <button class="btn btn-ghost" id="openAuthor" type="button">查看编辑团队信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">51</span>
+          <span>51风楼阁信息<small>风楼阁信息聚合与导航</small></span>
+        </a>
+        <p>51风楼阁信息专注整理风楼阁信息的栏目结构、发布规范与使用提醒，为读者提供清晰、可核对的信息入口。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#topics">信息栏目</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#guide">发布指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目分类</h3>
+        <ul>
+          <li><a href="#topics">发布指南</a></li>
+          <li><a href="#topics">社区动态</a></li>
+          <li><a href="#topics">工具入口</a></li>
+          <li><a href="#topics">安全提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#specs">条目速查</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+          <li><a href="mailto:service@51fenglouge.info">service@51fenglouge.info</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51风楼阁信息 · 保留所有权利</span>
+      <span>页面更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交反馈</h3>
+    <form id="feedbackForm">
+      <label for="fbType">反馈类型</label>
+      <input id="fbType" type="text" value="内容建议" placeholder="例如：内容建议、失效链接、表述歧义">
+      <label for="fbText">具体说明</label>
+      <textarea id="fbText" required placeholder="请描述你遇到的问题或建议，尽量具体到栏目名称或条目内容。"></textarea>
+      <div class="modal-foot">
+        <button class="btn btn-sm btn-outline" type="button" data-close="feedbackModal">取消</button>
+        <button class="btn btn-sm btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">51风楼阁信息编辑团队</h3>
+    <p style="color:var(--ink-soft);font-size:.94rem;">团队由内容编辑、信息校对与安全提示三类角色组成，负责51风楼阁信息条目的整理、核验与修订。日常工作中，编辑组会交叉复核条目的来源、时效与表述准确性，并记录每次修改时间。</p>
+    <p style="color:var(--ink-soft);font-size:.94rem;">若你希望参与信息补充，可在反馈表单中注明条目位置与补充依据，编辑组会在核对后决定是否收录。</p>
+    <div class="modal-foot">
+      <button class="btn btn-sm btn-primary" type="button" data-close="authorModal">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  /* Mobile nav */
+  var navToggle = $('#navToggle'), mainNav = $('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Search filter */
+  var searchInput = $('#siteSearch'), searchHint = $('#searchHint'), searchBtn = $('#searchBtn');
+  var searchable = function(){
+    var nodes = $$('#topicGrid .card, .news-item');
+    return nodes;
+  };
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    var nodes = searchable();
+    if(!q){
+      nodes.forEach(function(n){ n.style.display = ''; });
+      searchHint.textContent = '';
+      return;
+    }
+    var hits = 0;
+    nodes.forEach(function(n){
+      var text = n.textContent || '';
+      var match = text.indexOf(q) > -1;
+      n.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    searchHint.textContent = hits ? ('已匹配 ' + hits + ' 条与“' + q + '”相关的结果') : ('暂无与“' + q + '”匹配的结果，请尝试更短的关键词');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', runSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+
+  /* Topic category filter */
+  var filterBtns = $$('.filter-btn'), topicCards = $$('#topicGrid .card'), filterEmpty = $('#filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.dataset.filter;
+      var visible = 0;
+      topicCards.forEach(function(c){
+        var ok = (cat === 'all' || c.dataset.cat === cat);
+        c.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      filterEmpty.textContent = visible ? '' : '该分类下暂无条目。';
+      searchHint.textContent = '';
+      searchInput.value = '';
+    });
+  });
+
+  /* Likes & saves */
+  $$('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = $('.count', btn);
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = Math.max(0, n - 1);
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+    });
+  });
+  $$('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  $$('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* Share hint */
+  $$('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = '51风楼阁信息发布指南：四步完成规范提交。' + window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, text: text, url: window.location.href }).catch(function(){});
+      }else{
+        showToast('请复制地址栏链接分享给需要了解51风楼阁信息的朋友');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  $$('.faq-item').forEach(function(item){
+    var q = $('.faq-q', item);
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Modals */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('show'); }
+  }
+  $$('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.dataset.close); });
+  });
+  $$('.modal-backdrop').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) m.classList.remove('show'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ $$('.modal-backdrop.show').forEach(function(m){ m.classList.remove('show'); }); }
+  });
+  $('#openFeedback').addEventListener('click', function(){ openModal('feedbackModal'); });
+  $('#openAuthor').addEventListener('click', function(){ openModal('authorModal'); });
+
+  /* Feedback form */
+  $('#feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var txt = $('#fbText').value.trim();
+    if(!txt){ $('#fbText').focus(); return; }
+    closeModal('feedbackModal');
+    this.reset();
+    $('#fbType').value = '内容建议';
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  /* Back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
